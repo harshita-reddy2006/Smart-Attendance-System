@@ -1,0 +1,9 @@
+{
+  "camera_ip": "192.168.1.8",
+  "camera_port": 8080,
+  "wifi_ssid": "Galaxy S24 9372",
+  "fullscreen": true,
+  "session_duration_minutes": 40,
+  "iris_match_threshold": 0.38,
+  "excel_root": "/home/harshita/iris_attendance/data/attendance"
+}
